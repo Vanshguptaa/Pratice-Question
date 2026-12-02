@@ -1,2 +1,2 @@
 # Pratice-Question
-I had solved the problem for made the strong foundation in my problem solving.
+I have been solving problems to build a strong foundation in problem-solving.
